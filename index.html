@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A minimalist monochrome editorial site for thoughts, technical essays, and notes.">
+  <meta name="theme-color" content="#000000">
+  <title>Microwave8027</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="reading-progress" class="reading-progress" aria-hidden="true"></div>
+
+  <!-- Animated Monochrome White-to-Black Background -->
+  <div class="bg-gradient-layer" aria-hidden="true">
+    <div class="bg-orb bg-orb-1"></div>
+    <div class="bg-orb bg-orb-2"></div>
+    <div class="bg-orb bg-orb-3"></div>
+  </div>
+  <canvas id="bg-canvas" class="bg-canvas" aria-hidden="true"></canvas>
+
+  <!-- Sticky Top Navigation Bar -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#/" id="brand-link" class="brand-link" aria-label="Go to Home">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-text">Microwave8027</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <span class="nav-indicator" id="nav-indicator" aria-hidden="true"></span>
+        <button class="nav-btn is-active" data-nav="home" id="nav-home" type="button">Home</button>
+        <button class="nav-btn" data-nav="recent" id="nav-recent" type="button">Recent Posts</button>
+        <div class="nav-contact-wrap" id="nav-contact-wrap">
+          <button
+            class="nav-btn"
+            data-nav="contact"
+            id="nav-contact"
+            type="button"
+            aria-expanded="false"
+            aria-controls="contact-popover"
+          >Contact</button>
+
+          <div
+            class="contact-popover"
+            id="contact-popover"
+            role="dialog"
+            aria-label="Contact information"
+            hidden
+          >
+            <span class="contact-label">Direct Email</span>
+            <a href="mailto:wuyicong26@gmail.com" class="contact-email">wuyicong26@gmail.com</a>
+            <div class="contact-actions">
+              <a href="mailto:wuyicong26@gmail.com" class="contact-action-link">Send Email</a>
+              <button type="button" id="copy-email-btn" class="contact-copy-btn">Copy Email</button>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <!-- Home / Recent Posts View -->
+    <section id="home-view" class="view is-active" aria-label="Home and recent posts">
+      <div class="hero">
+        <p class="hero-kicker">Notes &amp; Essays</p>
+        <h1 class="hero-title">Ideas written in black and white.</h1>
+        <p class="hero-subtitle">
+          A quiet space for mathematics, software, and deep dives—authored directly from Markdown.
+        </p>
+      </div>
+
+      <section id="posts-section" class="posts-section" aria-labelledby="posts-heading">
+        <div class="posts-section-header">
+          <h2 id="posts-heading" class="section-title">Recent Posts</h2>
+          <span id="posts-count" class="posts-count">Loading...</span>
+        </div>
+        <div id="posts-grid" class="posts-grid" aria-live="polite">
+          <div class="post-skeleton"></div>
+          <div class="post-skeleton"></div>
+        </div>
+      </section>
+    </section>
+
+    <!-- Single Article View -->
+    <section id="article-view" class="view" aria-label="Article reader" hidden>
+      <div class="article-nav-top">
+        <button type="button" id="back-to-posts" class="back-btn">
+          <span class="back-arrow" aria-hidden="true">&larr;</span>
+          <span>Back to Posts</span>
+        </button>
+      </div>
+
+      <header class="article-header">
+        <div id="article-tags" class="article-tags"></div>
+        <h1 id="article-title" class="article-title"></h1>
+        <div id="article-meta" class="article-meta"></div>
+      </header>
+
+      <article id="article-body" class="markdown-body"></article>
+
+      <div class="article-footer">
+        <button type="button" id="article-bottom-back" class="back-btn">
+          <span class="back-arrow" aria-hidden="true">&larr;</span>
+          <span>Back to Recent Posts</span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span class="footer-copy">&copy; 2026 Microwave8027</span>
+      <a href="mailto:wuyicong26@gmail.com" class="footer-email">wuyicong26@gmail.com</a>
+    </div>
+  </footer>
+
+  <script src="js/markdown.js"></script>
+  <script src="js/background.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
