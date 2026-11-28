@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1c1c22" />
+      <stop offset="100%" stop-color="#000000" />
+    </linearGradient>
+    <linearGradient id="hammer-grad" x1="15%" y1="5%" x2="88%" y2="95%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="52%" stop-color="#b8b8c4" />
+      <stop offset="100%" stop-color="#4a4a56" />
+    </linearGradient>
+  </defs>
+  <rect width="32" height="32" rx="8" fill="url(#bg-grad)" />
+  <g transform="translate(4 4) rotate(-45 12 12)" fill="url(#hammer-grad)">
+    <path d="M5.4 5.2C5.4 4.54 5.94 4 6.6 4H14.8C16.7 4 18.2 4.95 19.1 6.55C19.35 7 19.03 7.55 18.52 7.55H16.2C15.55 7.55 15 8.05 14.85 8.68C14.72 9.22 14.24 9.6 13.68 9.6H6.6C5.94 9.6 5.4 9.06 5.4 8.4V5.2Z" />
+    <rect x="9.6" y="10.4" width="3.6" height="10.8" rx="1.8" />
+  </g>
+</svg>

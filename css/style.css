@@ -200,12 +200,17 @@ body {
   transform: translateY(-1px);
 }
 
-.brand-dot {
-  width: 9px;
-  height: 9px;
-  border-radius: 50%;
-  background: linear-gradient(180deg, #ffffff 0%, #666672 100%);
-  box-shadow: 0 0 12px rgba(255, 255, 255, 0.6);
+.brand-icon {
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+  filter: drop-shadow(0 0 10px rgba(255, 255, 255, 0.35));
+  transition: transform 260ms var(--ease-spring), filter 260ms var(--ease-smooth);
+}
+
+.brand-link:hover .brand-icon {
+  transform: rotate(-12deg) scale(1.06);
+  filter: drop-shadow(0 0 14px rgba(255, 255, 255, 0.55));
 }
 
 .brand-text {

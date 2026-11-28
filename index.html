@@ -6,6 +6,7 @@
   <meta name="description" content="A minimalist monochrome editorial site for thoughts, technical essays, and notes.">
   <meta name="theme-color" content="#000000">
   <title>Microwave8027</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -26,7 +27,19 @@
   <header class="site-header">
     <div class="header-inner">
       <a href="#/" id="brand-link" class="brand-link" aria-label="Go to Home">
-        <span class="brand-dot" aria-hidden="true"></span>
+        <svg class="brand-icon" viewBox="0 0 24 24" width="22" height="22" fill="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="hammer-gradient" x1="15%" y1="5%" x2="88%" y2="95%">
+              <stop offset="0%" stop-color="#ffffff" />
+              <stop offset="52%" stop-color="#b8b8c4" />
+              <stop offset="100%" stop-color="#444450" />
+            </linearGradient>
+          </defs>
+          <g transform="rotate(-45 12 12)" fill="url(#hammer-gradient)">
+            <path d="M5.4 5.2C5.4 4.54 5.94 4 6.6 4H14.8C16.7 4 18.2 4.95 19.1 6.55C19.35 7 19.03 7.55 18.52 7.55H16.2C15.55 7.55 15 8.05 14.85 8.68C14.72 9.22 14.24 9.6 13.68 9.6H6.6C5.94 9.6 5.4 9.06 5.4 8.4V5.2Z" />
+            <rect x="9.6" y="10.4" width="3.6" height="10.8" rx="1.8" />
+          </g>
+        </svg>
         <span class="brand-text">Microwave8027</span>
       </a>
 
